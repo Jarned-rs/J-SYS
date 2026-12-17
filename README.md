@@ -1,6 +1,6 @@
 # J-SYS
 # Overview & Why I built it
-J-SYS is a script that collects a wide range of information about a the PC that you run this program. The program was a good introduction into pulling system detials and will help me in future projects. The project is designed to be used with another script to achieve a larger program.
+J-SYS is a script that collects a wide range of information about a the PC that you run this program. The program was a good introduction into pulling system details and will help me in future projects. The project is designed to be used with another script to achieve a larger program.
 
 # Features
 The program collects the following information:
