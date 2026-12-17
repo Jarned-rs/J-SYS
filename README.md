@@ -70,6 +70,9 @@ Then run ./main.ps1 and it should work!
 # Output Files
 The program makes 2 files. One JSON and one CSV file to be used as a part of another project.
 
+<img width="273" height="1036" alt="Screenshot 2026-12-17 221203" src="https://github.com/user-attachments/assets/e80e0639-280a-4090-89f8-f4eef19a285d" />
+<img width="484" height="1038" alt="Screenshot 2026-12-17 221158" src="https://github.com/user-attachments/assets/a90b4336-0e00-4477-b491-564905a731cf" />
+
 # Limitations and Future Improvements
 - The program is only for windows which is something I may want to change
 - The program by itself outputs hard-to-use files (for a human to read)
